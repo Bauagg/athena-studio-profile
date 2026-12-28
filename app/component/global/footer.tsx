@@ -118,6 +118,9 @@ const Footer = () => {
 
                 {/* Copyright */}
                 <div className="mt-10 pt-6 border-t border-gray-200 text-center text-xs text-gray-400" style={{ fontFamily: 'Plus Jakarta Sans, sans-serif' }}>
+                    <p className="mb-1 text-sm text-gray-600">
+                        Athena Studio dan Luma dikelola oleh <span className="font-semibold">PT ADIKARA NUSANTARA INDONESIA</span>
+                    </p>
                     © 2026 ATHENA STUDIO. All right reserved.
                 </div>
             </div>
